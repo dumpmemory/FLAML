@@ -29,7 +29,7 @@ colorlog==6.12.0
 comm==0.2.3
 contourpy==1.3.3
 convertdate==2.5.1
-coverage==7.17.5
+coverage==7.18.0
 cryptography==50.0.2
 cycler==0.12.1
 databricks-sdk==0.171.0
@@ -43,7 +43,7 @@ executing==2.3.0
 fastapi==0.165.0
 fastjsonschema==2.22.3
 filelock==4.3.2
--e git+https://github.com/dumpmemory/FLAML@c5c7596fdba896098d0c52e29d7adce8563cbaec#egg=FLAML
+-e git+https://github.com/dumpmemory/FLAML@a98327df5f231e18a71577b1867d7b363f84d4da#egg=FLAML
 fonttools==4.69.1
 formulaic==1.2.2
 fqdn==1.6.0
@@ -57,9 +57,9 @@ h11==0.16.0
 hcrystalball==0.1.12
 hf-xet==1.8.0
 httpcore==1.0.9
-httpcore2==2.16.2
+httpcore2==2.17.0
 httpx==0.29.0
-httpx2==2.16.2
+httpx2==2.17.0
 huggingface_hub==2.5.0
 identify==2.6.20
 idna==3.20
@@ -92,6 +92,7 @@ jupyterlab==4.6.6
 jupyterlab_pygments==0.3.0
 jupyterlab_server==2.28.1
 jupyterlab_widgets==3.0.17
+kernels==0.19.1
 kiwisolver==1.5.1
 lark==1.3.1
 liac-arff==2.5.0
@@ -111,7 +112,7 @@ mlflow-skinny==2.22.1
 mpmath==1.3.0
 multidict==7.2.1
 multiprocess==0.70.19
-narwhals==2.29.0
+narwhals==2.30.0
 nbclient==0.11.0
 nbconvert==7.17.2
 nbformat==5.11.1
@@ -123,9 +124,9 @@ notebook==7.6.5
 notebook_shim==0.2.4
 numpy==1.26.4
 openml==0.15.1
-opentelemetry-api==1.45.2
-opentelemetry-sdk==1.45.2
-opentelemetry-semantic-conventions==0.66b2
+opentelemetry-api==1.45.3
+opentelemetry-sdk==1.45.3
+opentelemetry-semantic-conventions==0.66b3
 optuna==3.6.1
 overrides==7.7.0
 packaging==24.2
@@ -148,7 +149,7 @@ pyarrow==26.0.1
 pyasn1==0.6.5
 pyasn1_modules==0.4.2
 pycparser==3.12
-pycryptodome==4.6.0
+pycryptodome==4.7.0
 pydantic==2.14.4
 pydantic_core==2.50.5
 Pygments==2.21.0
@@ -158,7 +159,7 @@ pyparsing==3.3.3
 pytest==9.2.0
 pytest-rerunfailures==16.7
 python-dateutil==4.0.0
-python-discovery==1.9.8
+python-discovery==1.9.9
 python-json-logger==4.2.0
 pytorch-forecasting==1.8.0
 pytorch-lightning==2.6.6
@@ -166,7 +167,7 @@ pywinpty==3.1.2
 PyYAML==6.0.4
 pyzmq==27.3.0
 referencing==0.37.0
-regex==2026.11.25
+regex==2026.11.30
 requests==2.34.2
 rfc3339-validator==0.1.4
 rfc3986-validator==0.1.1
@@ -184,7 +185,7 @@ seqeval==1.2.2
 shellingham==1.5.4
 six==1.17.0
 smmap==5.0.3
-soupsieve==4.1.3
+soupsieve==4.1.4
 SQLAlchemy==2.1.9
 sqlparse==0.6.1
 stack-data==0.6.3
@@ -197,13 +198,14 @@ thop==0.1.1.post2209072238
 threadpoolctl==3.8.0
 tinycss2==1.5.1
 tokenizers==0.23.3
+tomlkit==0.15.3
 torch==2.15.0
 torchmetrics==1.9.0
 torchvision==0.29.2
 tornado==6.6.1
 tqdm==4.70.1
 traitlets==5.16.1
-transformers==5.24.1
+transformers==5.25.0
 truststore==0.10.5
 typer==0.29.3
 typing-inspection==0.4.5
