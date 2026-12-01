@@ -1,4 +1,4 @@
-coverage==7.17.5
+coverage==7.18.0
 dill==0.4.1
 hcrystalball==0.1.12
 ipykernel==7.4.0
@@ -13,7 +13,7 @@ nltk==3.10.4
 numpy==2.4.6
 optuna==3.6.1
 packaging==24.2
-pandas==3.1.1
+pandas==3.1.2
 psutil==7.2.2
 pytest-rerunfailures==16.7
 pytest==9.2.0
@@ -24,6 +24,6 @@ scipy==1.17.1
 seqeval==1.2.2
 statsmodels==0.15.0
 tensorboardX==2.6.5
-transformers==5.24.1
+transformers==5.25.0
 xgboost==3.2.0
-Current commit hash: cb7d734646b7c58e0ea95b95a1e6ec835f30243f
+Current commit hash: b79e4274cdb32d8c7f0e82e720d9efbc6d4f1a74
