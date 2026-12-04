@@ -34,6 +34,6 @@ tensorboardX==2.6.5
 thop==0.1.1-2209072238
 torch==2.15.0
 torchvision==0.29.2
-transformers==5.25.0
+transformers==5.26.0
 xgboost==3.2.0
-Current commit hash: a98327df5f231e18a71577b1867d7b363f84d4da
+Current commit hash: d3fd417be9f7ef583e53435c21ef1abf2b9ab64f
