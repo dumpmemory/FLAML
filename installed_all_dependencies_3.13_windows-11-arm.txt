@@ -36,8 +36,8 @@ distlib==0.4.4
 executing==2.3.0
 fastapi==0.165.1
 fastjsonschema==2.22.3
-filelock==4.3.0
--e git+https://github.com/dumpmemory/FLAML@e7eef1a6d42cbe89f3c3163c0b932ba470b24d09#egg=FLAML
+filelock==4.3.2
+-e git+https://github.com/dumpmemory/FLAML@d0cd3b2a3a03f3fd70936ad28cf7aed1ae247c9f#egg=FLAML
 fonttools==4.69.1
 formulaic==1.2.2
 fqdn==1.6.0
@@ -49,10 +49,10 @@ h11==0.16.0
 hcrystalball==0.1.12
 hf-xet==1.8.0
 httpcore==1.0.9
-httpcore2==2.17.1
+httpcore2==2.18.0
 httpx==0.29.0
-httpx2==2.17.1
-huggingface_hub==2.5.0
+httpx2==2.18.0
+huggingface_hub==2.6.0
 identify==2.6.20
 idna==3.21
 importlib_metadata==8.9.0
@@ -104,12 +104,12 @@ nbformat==5.11.1
 nest-asyncio2==1.7.4
 nltk==3.10.4
 nodeenv==1.12.0
-notebook==7.6.5
+notebook==7.6.6
 notebook_shim==0.2.4
 numpy==2.5.5
-opentelemetry-api==1.45.3
-opentelemetry-sdk==1.45.3
-opentelemetry-semantic-conventions==0.66b3
+opentelemetry-api==1.46.1
+opentelemetry-sdk==1.46.1
+opentelemetry-semantic-conventions==0.67b1
 optuna==3.6.1
 packaging==24.2
 pandas==3.1.2
@@ -117,8 +117,8 @@ pandocfilters==1.5.1
 parso==0.8.7
 patsy==1.0.3
 pillow==13.0.0
-pipx==1.18.19
-platformdirs==4.14.8
+pipx==1.19.1
+platformdirs==4.14.9
 pluggy==1.7.0
 pre_commit==4.7.0
 prometheus_client==0.26.0
@@ -139,7 +139,7 @@ pytest==9.2.0
 pytest-asyncio==1.5.0
 pytest-rerunfailures==16.7
 python-dateutil==4.0.0
-python-discovery==1.9.9
+python-discovery==1.9.10
 python-json-logger==4.2.0
 pywinpty==3.1.2
 PyYAML==6.0.4
@@ -164,7 +164,7 @@ shellingham==1.5.4
 six==1.17.0
 smmap==5.0.3
 soupsieve==4.1.4
-SQLAlchemy==2.1.9
+SQLAlchemy==2.1.10
 sqlparse==0.6.1
 stack-data==0.6.3
 starlette==1.10.0
