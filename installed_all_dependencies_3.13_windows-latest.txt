@@ -30,7 +30,7 @@ comm==0.2.3
 contourpy==1.4.0
 convertdate==2.5.1
 coverage==7.18.0
-cryptography==51.0.0
+cryptography==51.0.1
 cycler==0.12.1
 databricks-sdk==0.172.0
 datasets==5.2.0
@@ -42,8 +42,8 @@ evaluate==0.4.6
 executing==2.3.0
 fastapi==0.165.1
 fastjsonschema==2.22.3
-filelock==4.3.2
--e git+https://github.com/dumpmemory/FLAML@43a6f9d66fa55921faedf2050dd5cb24e5b652db#egg=FLAML
+filelock==4.3.3
+-e git+https://github.com/dumpmemory/FLAML@df031c6ef551e2867ad14ef307183277d7ff1ca0#egg=FLAML
 fonttools==4.69.1
 formulaic==1.2.2
 fqdn==1.6.0
@@ -57,10 +57,10 @@ h11==0.16.0
 hcrystalball==0.1.12
 hf-xet==1.8.0
 httpcore==1.0.9
-httpcore2==2.17.1
+httpcore2==2.18.0
 httpx==0.29.0
-httpx2==2.17.1
-huggingface_hub==2.5.0
+httpx2==2.18.0
+huggingface_hub==2.6.0
 identify==2.6.20
 idna==3.21
 importlib_metadata==8.9.0
@@ -120,13 +120,13 @@ nest-asyncio2==1.7.4
 networkx==3.7
 nltk==3.10.4
 nodeenv==1.12.0
-notebook==7.6.5
+notebook==7.6.6
 notebook_shim==0.2.4
 numpy==2.5.5
 openml==0.15.1
-opentelemetry-api==1.45.3
-opentelemetry-sdk==1.45.3
-opentelemetry-semantic-conventions==0.66b3
+opentelemetry-api==1.46.1
+opentelemetry-sdk==1.46.1
+opentelemetry-semantic-conventions==0.67b1
 optuna==3.6.1
 packaging==24.2
 pandas==3.0.6
@@ -158,7 +158,7 @@ pyparsing==3.3.3
 pytest==9.2.0
 pytest-rerunfailures==16.7
 python-dateutil==4.0.0
-python-discovery==1.9.9
+python-discovery==1.9.10
 python-json-logger==4.2.0
 pytorch-forecasting==1.8.0
 pytorch-lightning==2.6.6
@@ -186,7 +186,7 @@ shellingham==1.5.4
 six==1.17.0
 smmap==5.0.3
 soupsieve==4.1.4
-SQLAlchemy==2.1.9
+SQLAlchemy==2.1.10
 sqlparse==0.6.1
 stack-data==0.6.3
 starlette==1.10.0
@@ -224,7 +224,7 @@ widgetsnbextension==4.0.16
 workalendar==17.0.0
 wrapt==2.6.0.dev1
 xgboost==3.4.1
-xmltodict==1.0.5
+xmltodict==1.0.6
 xxhash==4.1.0
 yarl==1.25.1
 zipp==4.1.2
