@@ -46,7 +46,7 @@ executing==2.3.0
 fastapi==0.162.5
 fastjsonschema==2.22.3
 filelock==4.1.0
--e git+https://github.com/dumpmemory/FLAML@1c33658fcfb73eeb64e644ec0b14e5bb0d995136#egg=FLAML
+-e git+https://github.com/dumpmemory/FLAML@89f01a4ca8ad9891fd6575fda87f0b24b3c0d985#egg=FLAML
 fonttools==4.65.0
 formulaic==1.2.2
 fqdn==1.6.0
