@@ -34,10 +34,10 @@ defusedxml==0.7.1
 dill==0.4.1
 distlib==0.4.4
 executing==2.3.0
-fastapi==0.165.1
+fastapi==0.165.2
 fastjsonschema==2.22.3
 filelock==4.3.2
--e git+https://github.com/dumpmemory/FLAML@d0cd3b2a3a03f3fd70936ad28cf7aed1ae247c9f#egg=FLAML
+-e git+https://github.com/dumpmemory/FLAML@c017267a2fac06dbc3dec5c67cca744068ca6ecb#egg=FLAML
 fonttools==4.69.1
 formulaic==1.2.2
 fqdn==1.6.0
@@ -145,7 +145,7 @@ pywinpty==3.1.2
 PyYAML==6.0.4
 pyzmq==27.3.0
 referencing==0.37.0
-regex==2026.12.2
+regex==2026.12.6
 requests==2.34.2
 rfc3339-validator==0.1.4
 rfc3986-validator==0.1.1
