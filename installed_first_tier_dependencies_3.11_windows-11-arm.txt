@@ -26,4 +26,4 @@ statsmodels==0.15.0
 tensorboardX==2.6.5
 transformers==5.26.0
 xgboost==3.2.0
-Current commit hash: 7eb9d6fd6515f9561f03fd82e4ab687c89749a34
+Current commit hash: 19e690d07c15b4056a630713388b53407ff94f22
