@@ -24,6 +24,6 @@ scipy==1.18.1
 seqeval==1.2.2
 statsmodels==0.15.0
 tensorboardX==2.6.5
-transformers==5.26.0
+transformers==5.27.0
 xgboost==3.4.1
-Current commit hash: c5c2f8a3a5a8000ad32bff7b0ed03c7381997853
+Current commit hash: 0b663e4b030dc2ef0840ed5b90577242ffa329a6
