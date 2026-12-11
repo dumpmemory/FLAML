@@ -7,7 +7,7 @@ joblibspark==0.6.0
 jupyter==1.1.1
 lightgbm==4.7.0
 mlflow-skinny==2.22.1
-nbconvert==7.17.2
+nbconvert==7.18.0
 nbformat==5.11.1
 nltk==3.10.4
 numpy==2.5.5
@@ -24,6 +24,6 @@ scipy==1.18.1
 seqeval==1.2.2
 statsmodels==0.15.0
 tensorboardX==2.6.5
-transformers==5.27.0
+transformers==5.27.1
 xgboost==3.4.1
-Current commit hash: 635c63d3d77db58af3657fba3fc7b808a6e788e7
+Current commit hash: 6f66b031a2bf8d27ef0aeed83bfcb6f132679797
