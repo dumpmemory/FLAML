@@ -14,11 +14,11 @@ nbconvert==7.17.2
 nbformat==5.11.1
 nltk==3.10.4
 numpy==1.26.4
-openml==0.15.1
+openml==0.15.2
 optuna==3.6.1
 packaging==24.2
 pandas==2.3.3
-prophet==1.5.0
+prophet==1.6.0
 psutil==7.2.2
 pytest-rerunfailures==16.7
 pytest==9.2.0
@@ -38,4 +38,4 @@ torchvision==0.29.2
 transformers==5.20.2
 xgboost==1.7.6
 xgboost==1.7.6
-Current commit hash: b75de9d2c50fb667462017c3dc13036b7b0a8e3b
+Current commit hash: 1629c72575d9112940eedec5ccdd2e683c005545
