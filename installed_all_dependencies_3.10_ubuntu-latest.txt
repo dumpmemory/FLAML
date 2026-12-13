@@ -49,7 +49,7 @@ executing==2.3.0
 fastapi==0.162.5
 fastjsonschema==2.22.3
 filelock==4.1.0
--e git+https://github.com/dumpmemory/FLAML@1629c72575d9112940eedec5ccdd2e683c005545#egg=FLAML
+-e git+https://github.com/dumpmemory/FLAML@a96bb7f9fe32494dd9981a1d8f4989115c09ba6d#egg=FLAML
 fonttools==4.65.0
 formulaic==1.2.2
 fqdn==1.6.0
@@ -173,7 +173,7 @@ pyarrow==25.0.1
 pyasn1==0.6.5
 pyasn1_modules==0.4.2
 pycparser==3.11
-pycryptodome==4.7.0
+pycryptodome==4.8.0
 pydantic==2.14.4
 pydantic_core==2.50.5
 Pygments==2.21.0
@@ -183,7 +183,7 @@ pyparsing==3.3.3
 pytest==9.2.0
 pytest-rerunfailures==16.7
 python-dateutil==2.9.0.post0
-python-discovery==1.9.11
+python-discovery==1.9.12
 python-json-logger==4.2.0
 pytorch-forecasting==1.8.0
 pytorch-lightning==2.6.6
