@@ -33,7 +33,7 @@ convertdate==2.5.1
 coverage==7.16.2
 cryptography==51.0.1
 cycler==0.12.1
-databricks-sdk==0.175.0
+databricks-sdk==0.176.0
 datasets==5.2.0
 debugpy==1.8.22
 decorator==5.3.2
@@ -46,7 +46,7 @@ executing==2.3.0
 fastapi==0.162.5
 fastjsonschema==2.22.3
 filelock==4.1.0
--e git+https://github.com/dumpmemory/FLAML@9615bc52b1bd141c824803ea754a71e6f43c0508#egg=FLAML
+-e git+https://github.com/dumpmemory/FLAML@9837d116227bf573ebc65f26682fa5060dbd8ac5#egg=FLAML
 fonttools==4.65.0
 formulaic==1.2.2
 fqdn==1.6.0
@@ -54,7 +54,7 @@ frozenlist==1.8.0
 fsspec==2026.9.0
 gitdb==4.0.12
 GitPython==3.2.1
-google-auth==2.63.5
+google-auth==2.63.7
 graphviz==0.21
 greenlet==3.5.6
 h11==0.16.0
@@ -161,13 +161,13 @@ pyparsing==3.3.3
 pytest==9.2.0
 pytest-rerunfailures==16.7
 python-dateutil==3.0.0
-python-discovery==1.9.12
+python-discovery==1.9.14
 python-json-logger==4.2.0
 pytorch-forecasting==1.8.0
 pytorch-lightning==2.6.6
 pytz==2026.6
 pywinpty==3.1.2
-PyYAML==6.0.4
+PyYAML==6.0.5
 pyzmq==27.3.0
 referencing==0.37.0
 regex==2026.9.29
@@ -206,7 +206,7 @@ torch==2.14.1
 torchmetrics==1.9.0
 torchvision==0.29.2
 tornado==6.5.10
-tqdm==4.70.1
+tqdm==4.70.2
 traitlets==5.16.1
 transformers==5.20.2
 truststore==0.10.5
@@ -215,7 +215,7 @@ typing-inspection==0.4.5
 typing_extensions==4.16.0
 tzdata==2026.6
 uri-template==1.3.0
-urllib3==2.8.0
+urllib3==2.8.1
 uvicorn==0.54.0
 virtualenv==21.14.5
 wcwidth==0.9.6
