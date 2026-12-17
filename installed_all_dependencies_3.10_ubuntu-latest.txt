@@ -36,7 +36,7 @@ cuda-bindings==13.4.4
 cuda-pathfinder==1.8.3
 cuda-toolkit==13.0.3.0
 cycler==0.12.1
-databricks-sdk==0.176.0
+databricks-sdk==0.178.0
 datasets==5.2.0
 debugpy==1.8.22
 decorator==5.3.2
@@ -49,7 +49,7 @@ executing==2.3.0
 fastapi==0.162.5
 fastjsonschema==2.22.3
 filelock==4.1.0
--e git+https://github.com/dumpmemory/FLAML@54f375a1e5cd29005c1788084ac68f33115ebc1e#egg=FLAML
+-e git+https://github.com/dumpmemory/FLAML@88a267795abf0d3c60e68c40ac9a998a06ab5714#egg=FLAML
 fonttools==4.65.0
 formulaic==1.2.2
 fqdn==1.6.0
@@ -107,7 +107,7 @@ lightning==2.6.6
 lightning-utilities==0.15.3
 lunardate==0.3.1
 Mako==1.4.3
-markdown-it-py==4.3.0
+markdown-it-py==4.4.0
 MarkupSafe==3.0.4
 matplotlib==3.10.9
 matplotlib-inline==0.2.2
@@ -161,7 +161,7 @@ platformdirs==4.12.4
 plotly==7.2.0
 pluggy==1.7.0
 pre_commit==4.6.2
-prometheus_client==0.26.0
+prometheus_client==0.27.0
 prompt_toolkit==3.0.53
 propcache==0.5.4
 prophet==1.6.0
@@ -179,7 +179,7 @@ pydantic_core==2.50.5
 Pygments==2.21.0
 pyluach==2.3.0
 PyMeeus==0.5.12
-pyparsing==3.3.3
+pyparsing==3.3.4
 pytest==9.2.0
 pytest-rerunfailures==16.7
 python-dateutil==2.9.0.post0
