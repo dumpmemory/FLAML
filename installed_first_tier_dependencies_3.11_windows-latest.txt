@@ -32,8 +32,8 @@ seqeval==1.2.2
 statsmodels==0.15.0
 tensorboardX==2.6.5
 thop==0.1.1-2209072238
-torch==2.15.0
+torch==2.16.0
 torchvision==0.29.2
 transformers==5.27.1
 xgboost==3.2.0
-Current commit hash: aed8b0fbe6121f6b9ad038cf9ad51879cb725085
+Current commit hash: 9dedfb0f939ffd49123817449c3400f49242d501
