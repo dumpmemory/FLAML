@@ -31,7 +31,7 @@ convertdate==2.5.1
 coverage==7.18.0
 cryptography==51.0.1
 cycler==0.12.1
-databricks-sdk==0.178.0
+databricks-sdk==0.179.0
 datasets==5.2.0
 debugpy==1.8.23
 defusedxml==0.7.1
@@ -42,7 +42,7 @@ executing==2.3.0
 fastapi==0.168.3
 fastjsonschema==2.22.3
 filelock==4.7.0
--e git+https://github.com/dumpmemory/FLAML@9dedfb0f939ffd49123817449c3400f49242d501#egg=FLAML
+-e git+https://github.com/dumpmemory/FLAML@730dbf2c92f9b0a05d84b8382f0168a9894fa14e#egg=FLAML
 fonttools==4.69.1
 formulaic==1.2.2
 fqdn==1.6.0
@@ -182,11 +182,11 @@ seqeval==1.2.2
 shellingham==1.5.4
 six==1.17.0
 smmap==5.0.3
-soupsieve==4.1.5
+soupsieve==4.1.6
 SQLAlchemy==2.1.10
 sqlparse==0.6.1
 stack-data==0.6.3
-starlette==1.11.1
+starlette==1.11.2
 statsmodels==0.15.0
 sympy==1.14.0
 tensorboardX==2.6.5
@@ -203,7 +203,7 @@ tqdm==4.70.2
 traitlets==5.16.1
 transformers==5.27.1
 truststore==0.10.5
-turbohtml==1.17.4
+turbohtml==1.17.5
 typer==0.29.5
 typing-inspection==0.4.5
 typing_extensions==4.16.0
