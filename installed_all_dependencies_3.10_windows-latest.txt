@@ -33,7 +33,7 @@ convertdate==2.5.1
 coverage==7.16.2
 cryptography==51.0.1
 cycler==0.12.1
-databricks-sdk==0.179.0
+databricks-sdk==0.180.0
 datasets==5.2.0
 debugpy==1.8.23
 decorator==5.3.2
@@ -46,7 +46,7 @@ executing==2.3.0
 fastapi==0.162.5
 fastjsonschema==2.22.3
 filelock==4.1.0
--e git+https://github.com/dumpmemory/FLAML@35f8c4cfe999e84079ea7190aa4a8cc5f3edd431#egg=FLAML
+-e git+https://github.com/dumpmemory/FLAML@3f0504c2e2e6dbb719cb8a1c4ebee0ff1108dc6d#egg=FLAML
 fonttools==4.65.0
 formulaic==1.2.2
 fqdn==1.6.0
@@ -154,7 +154,7 @@ pycparser==3.11
 pycryptodome==4.8.0
 pydantic==2.14.4
 pydantic_core==2.50.5
-Pygments==2.21.0
+Pygments==2.21.1
 pyluach==2.3.0
 PyMeeus==0.5.12
 pyparsing==3.3.4
