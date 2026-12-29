@@ -10,7 +10,7 @@ mlflow-skinny==2.22.1
 nbconvert==7.18.0
 nbformat==5.11.1
 nltk==3.10.4
-numpy==2.5.5
+numpy==2.6.0
 optuna==3.6.1
 packaging==24.2
 pandas==3.1.2
@@ -26,4 +26,4 @@ statsmodels==0.15.0
 tensorboardX==2.6.5
 transformers==5.27.1
 xgboost==3.5.0
-Current commit hash: eef029ffc5676f1a61a24b5f5ff9efb9823ba8cf
+Current commit hash: 9961137925e3e0090a37fe9d005d650c543f4ce4
