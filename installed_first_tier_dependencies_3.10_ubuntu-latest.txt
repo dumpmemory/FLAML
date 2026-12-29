@@ -32,10 +32,10 @@ scipy==1.15.3
 seqeval==1.2.2
 statsmodels==0.15.0
 tensorboardX==2.6.5
-thop==0.1.1-2209072238
+thop==0.1.4
 torch==2.14.1
 torchvision==0.29.2
 transformers==5.20.2
 xgboost==1.7.6
 xgboost==1.7.6
-Current commit hash: 0ee2b510ecb2aeb71c34410a76d9635f844f1490
+Current commit hash: a6f3be03140277ac530ae8cfdff9df422a8e2db3
