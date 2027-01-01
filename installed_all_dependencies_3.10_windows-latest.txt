@@ -13,7 +13,7 @@ arrow==1.4.0
 asttokens==3.0.2
 async-lru==2.4.0
 async-timeout==5.0.1
-attrs==26.1.0
+attrs==26.2.0
 babel==2.19.0
 beautifulsoup4==4.15.0
 bleach==6.4.0
@@ -46,7 +46,7 @@ executing==2.3.0
 fastapi==0.162.5
 fastjsonschema==2.22.3
 filelock==4.1.0
--e git+https://github.com/dumpmemory/FLAML@0089530a4e0aa63d1f13f31687f513139571fdb3#egg=FLAML
+-e git+https://github.com/dumpmemory/FLAML@3fe2302a2aa01a60e6bada819edba9c598046e3c#egg=FLAML
 fonttools==4.65.0
 formulaic==1.2.2
 fqdn==1.6.0
@@ -183,7 +183,7 @@ safetensors==0.8.0
 scikit-base==1.0.2
 scikit-learn==1.7.2
 scipy==1.15.3
-Send2Trash==2.2.0
+Send2Trash==2.3.0
 seqeval==1.2.2
 shellingham==1.5.4
 six==1.17.0
